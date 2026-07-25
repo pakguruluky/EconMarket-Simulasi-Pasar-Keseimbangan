@@ -1,0 +1,6 @@
+{
+  "name": "EconMarket: Simulasi Pasar & Keseimbangan",
+  "description": "Simulasi interaktif pasar, hukum permintaan, penawaran, dan titik keseimbangan (equilibrium) untuk pembelajaran Ekonomi SMA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
